@@ -3,6 +3,7 @@
 `TCPKeepAlive yes`
 
 версии под разные платформы тут [https://github.com/funfun-dc5/qtbrynhildr/releases](https://github.com/funfun-dc5/qtbrynhildr/releases)
+
 для IOS [KeroRemote Free](https://itunes.apple.com/ru/app/keroremote-free/id918761122)
 
 при подключении указываете 
