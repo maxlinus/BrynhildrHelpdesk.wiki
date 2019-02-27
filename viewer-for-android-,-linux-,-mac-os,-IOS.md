@@ -8,7 +8,9 @@
 
 при подключении указываете 
 ip = ip ssh server
+
 port = ID из helpdesk
+
 password = пароль из helpdesk
 
 ![](https://github.com/maxlinus/BrynhildrHelpdesk/blob/master/pic/4.jpg?raw=true)
