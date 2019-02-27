@@ -7,6 +7,7 @@
 для IOS [KeroRemote Free](https://itunes.apple.com/ru/app/keroremote-free/id918761122)
 
 при подключении указываете 
+
 ip = ip ssh server
 
 port = ID из helpdesk
